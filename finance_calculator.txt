@@ -1,0 +1,3 @@
+# Finance Calculator
+
+This file will serve as a finance calculator.
